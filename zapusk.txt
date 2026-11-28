@@ -1,0 +1,3 @@
+cd C:\Users\matvey\Desktop\cam_app
+venv\Scripts\activate
+python main.py

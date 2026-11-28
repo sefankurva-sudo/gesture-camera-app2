@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+ultralytics
+pynput
+numpy
+pillow
+pytesseract
+pyttsx3
+dlib-bin
+face_recognition
